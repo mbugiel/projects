@@ -1,0 +1,583 @@
+{
+    "errorMessages": {
+        "error":"Error!",
+        "1": "Session not found",
+        "2": "Encryption error",
+        "3": "Decryption error",
+        "4": "Username in use",
+        "5": "Email address is already in use",
+        "6": "Error while adding user",
+        "7": "User not found",
+        "8": "Incorrect password",
+        "9": "Confirmation code has expired",
+        "10": "Too many incorrect attempts",
+        "11": "Incorrect confirmation code",
+        "12": "Confirmation code not found",
+        "13": "No items on receipt",
+        "14": "Null error",
+        "15": "Error while reading e-mail template",
+        "16": "Server response error",
+        "17": "Session has expired",
+        "18": "Duplicate error",
+        "19": "Object not found",
+        "20": "To short time between sending e-mails",
+        "21": "Password is invalid",
+        "default": "Unknown error"
+    },
+
+    "successMessages":{
+        "success":"Success!",
+        "welcome":"Welcome to Managemate ",
+        "emailSent":"We sent an e-mail",
+        "emailInfo":"Check Your inbox at {0} to get verification code.",
+        "logout":"Logged out",
+        "addItem":"Added Item",
+        "addService":"Added Service",
+        "deleteItem":"Deleted Item",
+        "editItem":"Edited Item",
+        "deleteItemType":"Deleted Group",
+        "addItemType":"Added Group",
+        "editItemType":"Edited Group",
+        "addItemCountingType":"Added Unit",
+        "editItemCountingType":"Edited Unit",
+        "deleteItemCountingType":"Deleted Unit",
+        "addClient":"Added Client",
+        "editClient":"Edited Client",
+        "deleteClient":"Deleted Client",    
+        "addConSite":"Added Construction",
+        "editConSite":"Edited construction",
+        "deleteConSite":"Deleted Construction",
+        "addCity":"Added City",
+        "addOrder":"Added Order",
+        "deleteOrder":"Deleted Order",
+        "editOrder":"Edited Order",
+        "addEditReceipt":"Saved Receipt",
+        "deleteReceipt":"Deleted Receipt",
+        "addCompany": "Added Company Information",
+        "editCompany": "Edited Company Information",
+        "addItemOnReceipt":"Added Item to The Receipt",
+        "addServiceOnReceipt":"Added Service to The Receipt",
+        "deleteItemOnReceipt":"Deleted Item from The Receipt",
+        "addAuthWorker":"Added Authorized Worker",
+        "editAuthWorker":"Edited Authorized Worker",
+        "deleteAuthWorker":"Deleted Authorized Worker"
+    },
+
+    "months":{
+        "1":"January",
+        "2":"February",
+        "3":"March",
+        "4":"April",
+        "5":"May",
+        "6":"June",
+        "7":"July",
+        "8":"August",
+        "9":"September",
+        "10":"October",
+        "11":"November",
+        "12":"December"
+    },
+
+    "deleteDialog":{
+        "itemTitle":"Delete Item?",
+        "itemTypeTitle":"Delete Group?",
+        "itemCountingTypeTitle":"Delete Measure Unit?",
+        "clientTitle":"Delete Client?",
+        "con_siteTitle":"Delete Construction?",
+        "serviceTitle":"Delete Service?",
+        "orderTitle":"Delete Order?",
+        "itemOnReceiptTitle":"Delete item from receipt?",
+        "authWorkerTitle":"Delete Authorized Worker?",
+        
+        "itemMessage":"Are you sure to delete item ",
+        "itemTypeMessage":"Deletion of a group cause deletion of all associated items!\nAre you sure to delete group ",
+        "itemCountingTypeMessage":"Deletion of a measure unit cause deletion of all associated items!\nAre you sure to delete unit ",
+        "clientMessage":"Are you sure to delete client ",
+        "con_siteMessage":"Are you sure to delete construction ",
+        "serviceMessage":"Are you sure to delete service ",
+        "orderMessage":"Are you sure to delete order ",
+        "itemOnReceiptMessage":"Are you sure to delete from receipt ",
+        "authWorkerMessage":"Are you sure to delete authorized worker ",
+        
+        "yes":"Yes",
+        "no":"No"
+    },
+
+    "editDialog":{
+        "itemTypeTitle":"Edit Group ",
+        "itemCountingTypeTitle":"Edit Unit ",
+        "cancel":"Cancel",
+        "confirm":"Confirm",
+        "empty":"Field can't be empty*"
+    },
+
+    "passwordDialog":{
+        "dialogTitle":"Type Your password to delete ",
+        "dialogLabel":"Password"
+    },
+    
+    "addDialog":{
+        "cityTitle":"Add City:",
+        "cityLabel":"City Name",
+        "cancel":"Cancel",
+        "add":"Add"
+    },
+
+    "selectItemDialog":{
+        "title":"Select the item You want to add:",
+        "button":"Add",
+        "buttonReturn":"Return",
+        "add":"OK",
+        "outOfStock":"Out of stock",
+        "notAvailable":"Nothing left on construction site"
+    },
+
+    "selectNumberDialog":{
+        "title":"Enter quantity:",
+        "label":"Quantity",
+        "labelSecond":"Comment on the item",
+        "cancel":"Cancel",
+        "ok":"OK",
+        "minValue":"Quantity has to be greater than 0 and less or equal to ",
+        "minZero":"Quantity has to be greater than 0"
+    },
+
+
+    "addReceiptDialog":{
+        "title":"Add Receipt",
+        "reservation":"Reservation"
+    },
+
+    "addAuthWorkerDialog":{
+        "title":"Add Authorized Worker"
+    },
+
+    "editAuthWorkerDialog":{
+        "title":"Edit Authorized Worker"
+    },
+
+    
+    "invoiceDialog":{
+        "title":"Invoice from month",
+        "type":"Invoice Type -",
+        "issueDate":"Issue Date",
+        "saleDate":"Sale Date",
+        "paymentDate":"Payment Date",
+        "paymentMethod":"Payment Method",
+        "discount":"Discount [%]",
+        "comment":"Comment on the Invoice",
+
+        "buttonShow":"Show Invoice",
+        "buttonDownload":"Download Invoice",
+        "buttonCancel":"Cancel"
+    },
+
+    "mainHeader": {
+        "about":"About the program",
+        "contact":"Contact",
+        "toProgram":"To the program"
+    },
+
+    "headerTabs":{
+        "m":{
+            "mainPage":"Main\u00a0Page"
+        },
+
+        "storage":{
+            "selfName":"Storage",
+            
+            "stock":"In Stock",
+            "itemAdd":"Add Item",
+            "itemType":"Item Groups",
+            "itemCountingType":"Measure Units"
+        },
+
+        "orders":{
+            "selfName":"Orders",
+
+            "orderList":"Order List",
+            "orderAdd":"New Order"
+        },
+
+        "clients":{
+            "selfName":"Clients",
+
+            "clientList":"Client List",
+            "clientAdd":"Add Client"
+        },
+
+        "constructions":{
+            "selfName":"Constructions",
+
+            "constructionList":"Construction List",
+            "constructionAdd":"Add Construction"
+        },
+
+        "services":{
+            "selfName":"Services",
+
+            "serviceList":"Services List",
+            "serviceAdd":"Add Service"
+
+        },
+
+        "invoices":{
+            "selfName":"Invoices",
+
+            "invoiceList":"Invoice List",
+            "invoiceAdd":"Issue an Invoice",
+            "invoiceAddAll":"Issue All Invoices"
+        },
+
+        "account":{
+            "selfName":"Account",
+            "accountConfirm":"Confirm",
+            "accountEdit":"Edit",
+            "logout":"Logout"
+        }
+    },
+
+    "itemList":{
+        "catalogNumber":"Catalog Number",
+        "name":"Name",
+        "nameExample":"Item Name",
+        "weight":"Weight [kg]",
+        "count":"Count",
+        "blockedCount":"Blocked Count",
+        "comment":"Notes",
+        "edit":"Edit",
+        "delete":"Delete",
+        "filter":"Filter:",
+        "errors":{
+            "itemListNotFound":"No Items Found"
+        }
+    },
+
+    "itemAdd":{
+        "selfName":"Add New Item:",
+        "catalogNumber":"Catalog Number",
+        "productName":"Product Name",
+        "productNameExample":"Example Name",
+        "itemType":"Item Group",
+        "itemTypeExample":"Example Group",
+        "weightKg":"Weight [kg]",
+        "count":"Count",
+        "blockedCount":"Reserved Count",
+        "price":"Net Price",
+        "taxPct":"Tax [%]",
+        "tradingType":"Trading Method",
+        "countingType":"Measure Unit",
+        "countingTypeExample":"pcs",
+        "comment":"Comment",
+        "errors":{
+            "itemTypes":"Add at least one item group before creating item.",
+            "tradingTypes":"Add at least one measure unit before creating item.",
+            "formError":"Fields can't be empty*"
+        }
+    },
+    "itemEdit":{
+        "selfName":"Edit Item:",
+        "confirm":"Confirm Changes"
+    },
+    "itemType":{
+        "selfName":"Item Group",
+        "addItemType":"Add Group",
+        "groupName":"Group Name",
+        "groupRate":"Rate",
+        "groupRatePct":"Rate in %",
+        "noGroups":"No Groups Found",
+        "add":"Dodaj"
+    },
+
+    "itemCountingType":{
+        "selfName":"Measure Unit",
+        "addItemCountingType":"Add Unit",
+        "noCountingTypes":"No Units Found",
+        "add":"Dodaj"
+    },
+
+    "clientList":{
+        "surname":"Surname",
+        "name":"Name",
+        "companyName":"Company Name",
+        "phoneNumber":"Phone Number",
+        "nip":"NIP",
+        "email":"Email",
+        "city":"City",
+        "address":"Address",
+        "postalCode":"Postal Code",
+        "comment":"Notes",
+        "edit":"Edit",
+        "delete":"Delete",
+        "filter":"Filter:",
+        "errors":{
+            "clientListNotFound":"No Clients Found"
+        }
+    },
+    "clientAdd":{
+        "selfName":"Add New Client:",
+        "surname":"Surname",
+        "name":"Name",
+        "companyName":"Company Name",
+        "companyNameExample":"Amazon",
+        "nip":"NIP",
+        "phoneNumber":"Phone Number",
+        "email":"Email",
+        "address":"Address",
+        "city":"City",
+        "cityExample":"Berlin",
+        "postalCode":"Postal Code",
+        "comment":"Notes",
+        "errors":{
+            "formError":{
+                "empty":"Fields can't be empty*",
+                "phone":"Enter a valid phone number*"
+            }
+        }
+    },
+    "clientEdit":{
+        "selfName":"Edit Client:",
+        "confirm":"Confirm Changes"
+    },
+
+    "con_siteList":{
+        "construction_site_name": "Construction Name",
+        "address": "Address",
+        "city": "City",
+        "postalCode": "Postal Code",
+        "comment": "Notes",
+        "edit": "Edit",
+        "delete": "Delete",
+        "filter": "Filter:",
+        "errors":{
+            "con_siteListNotFound": "Construction Sites Not Found"
+        }
+    },
+    "con_siteAdd":{
+        "selfName": "Add New Construction:",
+        "conSiteName": "Construction Name",
+        "address": "Address",
+        "city": "City",
+        "cityExample": "Berlin",
+        "postalCode": "Postal Code",
+        "comment": "Notes",
+        "errors":{
+            "formError":{
+                "empty": "Fields can't be empty*"
+            }
+        }
+    },
+    "con_siteEdit":{
+        "selfName":"Edit Construction Site:",
+        "confirm":"Confirm Changes"
+    },
+
+    "serviceList":{
+        "serviceName":"Service Name",
+        "price":"Net Price",
+        "taxPct":"Tax [%]",
+        "errors":{
+            "serviceNotFound":"No Services Found"
+        }
+    },
+    
+    "serviceAdd":{
+        "selfName":"Add New Service:",
+        
+        "serviceName":"Service Name"
+    },
+
+    
+    "serviceEdit":{
+        "selfName":"Edit Service",
+
+        "confirm":"Confirm Changes"
+    },
+ 
+    "orderList":{
+        "orderName":"Order Name",
+        "clientName":"Client",
+        "constructionSiteName":"Construction",
+        "status":"Status",
+        "statusAll":"All",
+        "statusActive":"Active",
+        "statusInactive":"Inactive",
+        "creationDate":"Creation Date",
+        "errors":{
+            "ordersNotFound":"No Orders Found"
+        }
+    },
+
+    "orderAdd":{
+        "selfName":"Add New Order:",
+        "orderName":"Order Name",
+        "client":"Client",
+        "conSite":"Construction Site",
+        "status":"Status",
+        "defaultPaymentMethod":"Default Payment Method",
+        "defaultPaymentDateOffset":"Number of Days to Pay",
+        "defaultDiscount":"Invoice Discount [%]",
+        "comment":"Comment",
+        "orderAdd":"Add Order",
+        "errors":{
+            "clientListNotFound":"No Clients Found",
+            "con_siteListNotFound":"Construction Sites Not Found",
+            "formError":"Fields can't be empty*"
+        }
+
+    },
+
+    "orderEdit":{
+        "selfName":"Edit Order:",
+        "creationDate":"Creation Date",
+        "confirm":"Confirm Changes"
+    },
+
+    "orderInfo":{
+        "selfName":"Order:",
+        "conSite":"Relates to Construction Site",
+        "Address":"Address:",
+        "client":"Related Client",
+        "clientMail":"e-mail:",
+        "clientPhone":"phone:",
+        "clientNip":"NIP:",
+        "status":"Status",
+        "defaultPaymentDateOffset":"Default number of Days to Pay the Invoice",
+        "defaultDiscount":"Default discount given on invoice",
+        "creationDate":"Creation Date",
+        "comment":"Comment on the Order",
+        "noComment":"No comments",
+        "receipts":"Order Receipts:",
+        "receiptsIn":"Returns",
+        "receiptsOut":"Releases",
+        "receiptsInNew":"New Return",
+        "receiptsOutNew":"New Release"
+    },
+
+    "receiptList":{
+        "receiptsIn":"Returns",
+        "receiptsOut":"Releases",
+        "receiptsHeader":"in order",
+        "date":"Date",
+        "element":"Element",
+        "transport":"Transport",
+        "summaryWeight":"summary Weight",
+        "comment":"Comment on the Order",
+        "errors":{
+            "receiptsNotFound":"No receipts found"
+        }
+    },
+
+    "receiptEdit":{
+        "receiptAdd":"Adding",
+        "receiptEdit":"Editing",
+        "receiptIn":"Return",
+        "receiptOut":"Release",
+        "receiptAddHeader":"in order",
+        "element":"Element",
+        "transport":"Transport",
+        "comment":"Comment on the Order",
+        "itemAdd":"Add Item",
+        "itemService":"Add Service",
+        "servicePrice":"Net Price",
+        "serviceTaxPct":"Tax [%]",
+        "itemReturn":"Return Item",
+        "itemNo":"No.",
+        "itemCatNum":"Cat. No.",
+        "itemName":"Name",
+        "itemCountingType":"Measure unit",
+        "itemCount":"Count",
+        "itemAvailableCount":"Available Count to Return",
+        "itemWeight":"Element weight [kg]",
+        "itemSummaryWeight":"Summary weight [kg]",
+        "SummaryWeight":"Summary weight [kg]:",
+        "buttonAdd":"Add Receipt",
+        "buttonSave":"Save Receipt",
+
+        "errors":{
+            "itemListNotFound":"Add at least one item to save receipt",
+            "itemsOnReceiptNotFound":"No items on receipt found"
+        }
+
+    },
+
+    "account":{
+        "selfName": "My Company Details",
+        "name": "Name",
+        "surname": "Surname",
+        "companyName": "Company Name",
+        "nip": "NIP",
+        "phoneNumber": "Phone Number",
+        "email": "Email",
+        "address": "Address",
+        "city": "City",
+        "postalCode": "Postal Code",
+        "bankName": "Bank Name",
+        "bankNumber": "Bank Account Number",
+        "webPage": "Website",
+        "moneySign": "Currency",
+        "moneySignDecimal": "Hundredth of a Currency",
+        "companyLogo":"Add Company Logo:",
+        "fileUpload": "Drag and drop the file here or click to select the file. Max",
+        "imgAltText":"Logo preview",
+        "errors":{
+            "mustFill": "You must add this data to be on the invoice.",
+            "fileType": "Not allowed file type!",
+            "formError":{
+                "empty": "Fields cannot be empty*",
+                "phone": "Enter a valid phone number*"
+            },
+            "fileSize":"Your file is too large - max supported size:"
+        }
+    },
+
+    "clientInfo":{
+        "selfName":"Client:",
+        "client":"Client Information",
+        "comment":"Notes",
+        "address":"Address:",
+        "email":"Email:",
+        "phone":"Phone Number:",
+        "nip":"NIP:"
+    },
+
+    "authWorkerList":{
+        "selfName":"Authorized Workers",
+        "authWorkerNew":"New Authorized Worker",
+        "surname":"Surname",
+        "name":"Name",
+        "contact":"Contact",
+        "collection":"Collection",
+        "phoneNumber":"Phone Number",
+        "email":"Email",
+        "comment":"Notes",
+        "edit":"Edit",
+        "delete":"Delete",
+        "errors":{
+            "authWorkerListNotFound": "No authorized workers found"
+        }
+    },
+
+
+    "invoiceAdd":{
+        "availableInvoice":"Available Invoices",
+        "chooseInvoices":"Choose Invoices",
+        "chooseOrder":"Choose Order"
+    },
+
+
+    "invoiceList":{
+        "invoiceType":"Invoice Type",
+        "invoiceTypeAll":"All",
+        "invoiceTypeSale":"Sale",
+        "invoiceTypeLease":"Lease",
+        "invoiceHeader":"Available invoices in order",
+        "issue":"Issue Invoice",
+        "month":"Month",
+        "year":"Year",
+        "errors":{
+            "invoiceListNotFound": "No available invoices found"
+        }
+    }
+
+}
